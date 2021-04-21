@@ -1,6 +1,7 @@
 **Project Management**
 * [[Roadmap]]
 * [[Development Process]]
+* [[Architecture Decision Records]]
 * [[Issue Tracking]]
   * [[Issues Triaging]]
   * [[Community Issue Tracking]]
