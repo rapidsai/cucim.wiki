@@ -1,0 +1,31 @@
+# Version 21.06.00 (June 8, 2021)
+
+## What's new?
+
+1. Change version scheme from SemVer to CalVer ([#32](https://github.com/rapidsai/cucim/pull/32))
+2. Implement cache mechanism ([#48](https://github.com/rapidsai/cucim/pull/48))
+3. Support `__cuda_array_interface__` ([#48](https://github.com/rapidsai/cucim/pull/48))
+
+### Cache Mechanism
+
+cuCIM now supports the cache mechanism for the unligned use case.
+
+![image](https://user-images.githubusercontent.com/1928522/120849255-ae63b380-c52a-11eb-80c3-8411990e6c25.png)
+
+Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/blob/v21.06.00/notebooks/Using_Cache.ipynb) to see how to use the feature.
+
+### Support `__cuda_array_interface__`
+
+In addition to the [`__array_interface__`](https://numpy.org/doc/stable/reference/arrays.interface.html), cuCIM now supports [`__cuda_array_interface__` protocol](https://numba.readthedocs.io/en/stable/cuda/cuda_array_interface.html).
+
+Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/blob/v21.06.00/notebooks/Basic_Usage.ipynb#__cuda_array_interface__-support] to see how to use the feature.
+
+## Fixes
+
+- Check compression method used in the image for SVS format ([#19](https://github.com/rapidsai/cucim/pull/19))
+- Avoid use of deprecated cp.float, cp.int, cp.bool ([#29](https://github.com/rapidsai/cucim/pull/29))
+- Fix a memory leak in Deflate decoder ([#48](https://github.com/rapidsai/cucim/pull/48))
+
+## Improvements
+
+- Use CuPy 9 ([#20](https://github.com/rapidsai/cucim/pull/20))
