@@ -18,6 +18,7 @@
 
 **Documentation**
 
+* [Release Notes](https://github.com/rapidsai/cucim/wiki/Release-Notes)
 * [NVIDIA blog post](https://developer.nvidia.com/blog/cucim-rapid-n-dimensional-image-processing-and-i-o-on-gpus)
 * [Quansight blog post](https://www.quansight.com/post/performance-for-image-processing-with-cucim)
 * [GTC presentation](https://www.nvidia.com/en-us/gtc/catalog/?search=cuCIM#/)
