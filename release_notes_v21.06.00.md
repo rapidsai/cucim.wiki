@@ -8,7 +8,7 @@
 
 ### Cache Mechanism
 
-cuCIM now supports the cache mechanism for the unligned use case.
+cuCIM now supports the cache mechanism for the unaligned use case.
 
 ![image](https://user-images.githubusercontent.com/1928522/120849255-ae63b380-c52a-11eb-80c3-8411990e6c25.png)
 
