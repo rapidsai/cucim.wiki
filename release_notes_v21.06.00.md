@@ -18,7 +18,7 @@ Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/bl
 
 In addition to the [`__array_interface__`](https://numpy.org/doc/stable/reference/arrays.interface.html), cuCIM now supports [`__cuda_array_interface__` protocol](https://numba.readthedocs.io/en/stable/cuda/cuda_array_interface.html).
 
-Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/blob/v21.06.00/notebooks/Basic_Usage.ipynb#__cuda_array_interface__-support] to see how to use the feature.
+Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/blob/v21.06.00/notebooks/Basic_Usage.ipynb#__cuda_array_interface__-support) to see how to use the feature.
 
 ## Fixes
 
