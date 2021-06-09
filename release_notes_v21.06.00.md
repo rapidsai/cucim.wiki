@@ -10,7 +10,8 @@
 
 cuCIM now supports the cache mechanism for the unaligned use case.
 
-![image](https://user-images.githubusercontent.com/1928522/120849255-ae63b380-c52a-11eb-80c3-8411990e6c25.png)
+![image](https://user-images.githubusercontent.com/1928522/118344737-c07ea300-b4e4-11eb-9c95-15c2e5022274.png)
+![image](https://user-images.githubusercontent.com/1928522/120849176-92601200-c52a-11eb-9c38-92e55c3d413a.png)
 
 Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/blob/v21.06.00/notebooks/Using_Cache.ipynb) to see how to use the feature.
 
