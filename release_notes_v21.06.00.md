@@ -29,3 +29,4 @@ Please check [this notebook](https://nbviewer.jupyter.org/github/gigony/cucim/bl
 ## Improvements
 
 - Use CuPy 9 ([#20](https://github.com/rapidsai/cucim/pull/20))
+  - CuPy 9 is officially released so you don't need to install the release candidate (e.g., 9.0.0b3) anymore.
