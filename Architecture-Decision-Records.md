@@ -6,7 +6,7 @@ Please refer to https://github.com/joelparkerhenderson/architecture_decision_rec
 
 ## ADR file name conventions
 
-- The name starts with three-digit number to specify the ID of the ADR. e.g., `001_choose_database.md`.
+- The name starts with a three-digit number to specify the ID of the ADR. e.g., `001_choose_database.md`.
 - The name has a present tense imperative verb phrase. This helps readability and matches our commit message format.
 - The name uses lowercase and underscores (same as this repo). This is a balance of readability and system usability.
 - The extension is markdown. This can be useful for easy formatting.
@@ -21,4 +21,5 @@ Example
 ## List of ADRs
 
 - [[001_support_image_cache.md]]
+- [[002_setup_tests.md]]
 
