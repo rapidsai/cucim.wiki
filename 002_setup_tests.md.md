@@ -77,6 +77,10 @@ Testing frameworks
 
 - Use [PyTest](https://pypi.org/project/pytest/).
 
+Benchmark
+
+- Use [pytest-benchmark](https://pytest-benchmark.readthedocs.io/en/stable/index.html).
+
 Profiler
 
 - Provide a way to run a system test with [Scalene](https://github.com/plasma-umass/scalene).
@@ -163,6 +167,10 @@ Testing frameworks
 2. [PyTest](https://pypi.org/project/pytest/)
 3. [nose2](https://docs.nose2.io/en/latest/)
 
+Benchmark
+
+- [pytest-benchmark](https://pytest-benchmark.readthedocs.io/en/stable/index.html)
+
 Profiler
 
 - [Scalene](https://github.com/plasma-umass/scalene)
@@ -219,6 +227,10 @@ Testing frameworks (see https://www.softwaretestinghelp.com/python-testing-frame
 1. Built-in [unittest](https://docs.python.org/3/library/unittest.html) package: No dependency with 3rdparty package but test code is verbose compared with PyTest.
 2. [PyTest](https://pypi.org/project/pytest/): Many functionalities and plugins. Easy to use. `skimage` module is already using this.
 3. [nose2](https://docs.nose2.io/en/latest/): Extension of `unittest`.
+
+Benchmark
+
+- [pytest-benchmark](https://pytest-benchmark.readthedocs.io/en/stable/index.html): This looks a good choice with PyTest (https://subscription.packtpub.com/book/application_development/9781787282896/1/ch01lvl1sec2/better-tests-and-benchmarks-with-pytest-benchmark).
 
 Profiler
 
