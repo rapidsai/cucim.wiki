@@ -1,5 +1,9 @@
 # Version 21.08.01 (August 10, 2021)
 
+There are no new critical features in this release, but there are several enhancements/bug fixes.
+
+We announced the cuCIM at the [SciPy 2021 Conference](https://www.scipy2021.scipy.org/) (July 14). You can view the recorded video on YouTube ([link](https://youtu.be/G46kOOM9xbQ)).
+
 ## 🐛 Bug Fixes
 
 - Remove int-type bug on Windows in skimage.measure.label ([#72](https://github.com/rapidsai/cucim/pull/72)) [@grlee77](https://github.com/grlee77)
