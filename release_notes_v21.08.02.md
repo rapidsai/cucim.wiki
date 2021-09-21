@@ -33,7 +33,7 @@ The above methods are exposed to MONAI (CuCIM Transforms [#2932](https://github.
 - rand_image_flip
 - rand_image_rotate_90
 
-Special thanks to Chirayu Garg([@chirayuG-nvidia](https://github.com/chirayuG-nvidia)) for implementing C++ CUDA Kernels of the above transform methods!
+Special thanks to **Chirayu Garg**([@chirayuG-nvidia](https://github.com/chirayuG-nvidia)) for implementing C++ CUDA Kernels of the above transform methods!
 
 ## 🚀 New Features
 
