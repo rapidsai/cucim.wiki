@@ -34,12 +34,6 @@ The above methods are exposed to MONAI (CuCIM Transforms [#2932](https://github.
 - rand_image_rotate_90
 
 
-## 🐛 Bug Fixes
-
-## 📖 Documentation
-
 ## 🚀 New Features
 
 - Add transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100)) [@shekhardw](https://github.com/shekhardw)
-
-## 🛠️ Improvements
