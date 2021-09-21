@@ -1,5 +1,9 @@
 # Version 21.08.02 (September 20, 2021)
 
+This version would be available only through PyPI package (https://pypi.org/project/cucim/21.8.2/).
+
+The transforms added in this version would be available to both Conda and PyPI registry in the next version of cuCIM (v21.10.00).
+
 ## 💡 What's New?
 
 ### Add high-performance transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100))
