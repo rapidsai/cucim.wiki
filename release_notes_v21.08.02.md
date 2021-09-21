@@ -18,7 +18,7 @@ We have implemented the following methods in this release.
   - rand_image_flip
   - rand_image_rotate_90
 
-The above methods are exposed to MONAI through `cucim.core.operations.expose.transform` module
+The above methods are exposed to MONAI (CuCIM Transforms [#2932](https://github.com/Project-MONAI/MONAI/pull/2932)) through `cucim.core.operations.expose.transform` module
 
 - color_jitter
 - image_flip
