@@ -39,7 +39,7 @@ The above methods are exposed to MONAI (CuCIM Transforms [#2932](https://github.
 Special thanks to **Chirayu Garg**([@chirayuG-nvidia](https://github.com/chirayuG-nvidia)) for implementing C++ CUDA Kernels of the above transform methods!
 
 
-### 2. Enable GDS and Support Runtime Context (__enter__, __exit__) for CuFileDriver and CuImage ([#106](https://github.com/rapidsai/cucim/pull/106))
+### 2. Enable GDS and Support Runtime Context (\_\_enter\_\_, \_\_exit\_\_) for CuFileDriver and CuImage ([#106](https://github.com/rapidsai/cucim/pull/106))
 
 #### Enabling GDS
 
