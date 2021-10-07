@@ -4,12 +4,12 @@ This version would be available through both Conda (https://anaconda.org/rapidsa
 
 ## 🚀 New Features
 
-- Add transforms for Digital Pathology (#100) @shekhardw @chirayuG-nvidia
-- Enable GDS and Support Runtime Context (__enter__, __exit__) for CuFileDriver and CuImage (#106) @gigony
-- Add a mechanism for user to know the availability of cucim.CuImage (#107) @gigony
-- Support raw RGB tiled TIFF (#108) @gigony
+1. Add transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100)) [@shekhardw](https://github.com/shekhardw) [@chirayuG-nvidia](https://github.com/chirayuG-nvidia)
+2. Enable GDS and Support Runtime Context (\_\_enter\_\_, \_\_exit\_\_) for CuFileDriver and CuImage ([#106](https://github.com/rapidsai/cucim/pull/106)) [@gigony](https://github.com/gigony)
+3. Add a mechanism for user to know the availability of cucim.CuImage ([#107](https://github.com/rapidsai/cucim/pull/107)) [@gigony](https://github.com/gigony)
+4. Support raw RGB tiled TIFF ([#108](https://github.com/rapidsai/cucim/pull/108)) [@gigony](https://github.com/gigony)
 
-### Add high-performance transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100))
+### 1. Add high-performance transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100))
 
 We have implemented the following methods in this release.
 
@@ -39,7 +39,7 @@ The above methods are exposed to MONAI (CuCIM Transforms [#2932](https://github.
 Special thanks to **Chirayu Garg**([@chirayuG-nvidia](https://github.com/chirayuG-nvidia)) for implementing C++ CUDA Kernels of the above transform methods!
 
 
-### Enable GDS and Support Runtime Context (__enter__, __exit__) for CuFileDriver and CuImage ([#106](https://github.com/rapidsai/cucim/pull/106))
+### 2. Enable GDS and Support Runtime Context (__enter__, __exit__) for CuFileDriver and CuImage ([#106](https://github.com/rapidsai/cucim/pull/106))
 
 #### Enabling GDS
 
@@ -122,7 +122,7 @@ RuntimeError: [Error] The image file is closed!
 [Plugin: cucim.kit.cuslide] Unloaded.
 ```
 
-### Add a mechanism for users to know the availability of cucim.CuImage ([#107](https://github.com/rapidsai/cucim/pull/107))
+### 3. Add a mechanism for users to know the availability of cucim.CuImage ([#107](https://github.com/rapidsai/cucim/pull/107))
 
 Added `cucim.is_available(module_name)` method.
 (module_name (str): Name of the module to check. (e.g. "skimage", "core", and "clara"))
@@ -142,13 +142,13 @@ True
 False
 ```
 
-### Support raw RGB tiled TIFF ([#108](https://github.com/rapidsai/cucim/pull/108))
+### 4. Support raw RGB tiled TIFF ([#108](https://github.com/rapidsai/cucim/pull/108))
 
 Due to [#17](https://github.com/rapidsai/cucim/issues/17) ([BUG] Compression scheme 33003 tile decoding is not implemented), [#19](https://github.com/rapidsai/cucim/pull/19) (Check compression method used in the image) was merged so cuCIM has been handling only particular formats (only jpeg/deflate-compressed image).
 
 If the input TIFF image has no-compressed RAW tile image, cuCIM showed the following error message:
 
-> RuntimeError: This format (compression: 1, sample_per_pixel: 1, planar_config: 1, photometric: 1) is not supported yet!. 
+> RuntimeError: This format (compression: 1, sample_per_pixel: 1, planar_config: 1, photometric: 1) is not supported yet!.
 
 https://github.com/Project-MONAI/MONAI/pull/2987/checks?check_run_id=3667530814#step:7:15641
 
@@ -158,13 +158,13 @@ This supports https://github.com/Project-MONAI/MONAI/pull/2987.
 
 ## 🐛 Bug Fixes
 
-- fix failing regionprops test cases (#110) @grlee77
+- fix failing regionprops test cases ([#110](https://github.com/rapidsai/cucim/pull/110)) [@grlee77](https://github.com/grlee77)
 
 ## 📖 Documentation
 
-- Forward-merge branch-21.08 to branch-21.10 (#88) @jakirkham
-- Update PyPI cuCIM v21.08.01 README.md and CHANGELOG.md (#87) @gigony
+- Forward-merge branch-21.08 to branch-21.10 ([#88](https://github.com/rapidsai/cucim/pull/88)) [@jakirkham](https://github.com/jakirkham)
+- Update PyPI cuCIM v21.08.01 README.md and CHANGELOG.md ([#87](https://github.com/rapidsai/cucim/pull/87)) [@gigony](https://github.com/gigony)
 
 ## 🛠️ Improvements
 
-- ENH Replace gpuci_conda_retry with gpuci_mamba_retry (#69) @dillon-cullinan
+- ENH Replace gpuci_conda_retry with gpuci_mamba_retry ([#69](https://github.com/rapidsai/cucim/pull/69)) [@dillon-cullinan](https://github.com/dillon-cullinan)
