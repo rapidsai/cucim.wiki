@@ -1,8 +1,13 @@
-# Version 21.10.00 (Oct XX, 2021)
+# Version 21.10.00 (Oct 06, 2021)
 
 This version would be available through both Conda (https://anaconda.org/rapidsai/cucim) and PyPI package (https://pypi.org/project/cucim/21.10.0/).
 
-## What's new?
+## 🚀 New Features
+
+- Add transforms for Digital Pathology (#100) @shekhardw @chirayuG-nvidia
+- Enable GDS and Support Runtime Context (__enter__, __exit__) for CuFileDriver and CuImage (#106) @gigony
+- Add a mechanism for user to know the availability of cucim.CuImage (#107) @gigony
+- Support raw RGB tiled TIFF (#108) @gigony
 
 ### Add high-performance transforms for Digital Pathology ([#100](https://github.com/rapidsai/cucim/pull/100))
 
@@ -143,12 +148,23 @@ Due to [#17](https://github.com/rapidsai/cucim/issues/17) ([BUG] Compression sch
 
 If the input TIFF image has no-compressed RAW tile image, cuCIM showed the following error message:
 
-> RuntimeError: This format (compression: 1, sample_per_pixel: 1, planar_config: 1, photometric: 1) is not supported yet!. https://github.com/Project-MONAI/MONAI/pull/2987/checks?check_run_id=3667530814#step:7:15641
+> RuntimeError: This format (compression: 1, sample_per_pixel: 1, planar_config: 1, photometric: 1) is not supported yet!. 
+
+https://github.com/Project-MONAI/MONAI/pull/2987/checks?check_run_id=3667530814#step:7:15641
 
 Now cuCIM supports a raw RGB tiled TIFF with fast-path, re-allowing non-compressed image with slow-path (in case the input is not tiled RGB image).
 
 This supports https://github.com/Project-MONAI/MONAI/pull/2987.
 
-## Fixes
+## 🐛 Bug Fixes
 
-## Improvements
+- fix failing regionprops test cases (#110) @grlee77
+
+## 📖 Documentation
+
+- Forward-merge branch-21.08 to branch-21.10 (#88) @jakirkham
+- Update PyPI cuCIM v21.08.01 README.md and CHANGELOG.md (#87) @gigony
+
+## 🛠️ Improvements
+
+- ENH Replace gpuci_conda_retry with gpuci_mamba_retry (#69) @dillon-cullinan
