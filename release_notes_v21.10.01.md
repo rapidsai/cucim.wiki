@@ -8,6 +8,6 @@ This version would be only available through the PyPI package (https://pypi.org/
 
 ### Support Aperio SVS (.svs)
 
-cuCIM now supports Aperio SVS format with help of OpenJpeg for jpeg2k-compressed data.
+cuCIM now supports Aperio SVS format with help of [OpenJpeg](https://www.openjpeg.org/) for decoding jpeg2k-compressed data.
 
 Please check [this notebook](https://nbviewer.org/github/gigony/cucim/blob/supporting_svs_notebook/notebooks/Supporting_Aperio_SVS_Format.ipynb) to see how to use the feature.
