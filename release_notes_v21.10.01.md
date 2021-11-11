@@ -26,3 +26,8 @@ Please check [this notebook](https://nbviewer.org/github/gigony/cucim/blob/suppo
 
 The detailed data is available [here](https://docs.google.com/spreadsheets/d/15D1EqNI_E9x_S8i3kJLwBxMcEmwk8SafW0WryMrAm6A/edit#gid=369408723).
 
+
+### UPDATE (2021-11-11)
+
+We found a bug in Cache which caused performance degradation in some cases.
+The issue is fixed by [Fix thread contention in Cache #145](https://github.com/rapidsai/cucim/pull/145) and the fix would be available in the next version (v21.12.00).
