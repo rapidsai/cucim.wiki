@@ -2,6 +2,7 @@
 
 ## 2021
 
+### [v21.10.01](https://github.com/rapidsai/cucim/wiki/release_notes_v21.12.00)
 ### [v21.10.01](https://github.com/rapidsai/cucim/wiki/release_notes_v21.10.01)
 ### [v21.10.00](https://github.com/rapidsai/cucim/wiki/release_notes_v21.10.00)
 ### [v21.08.02](https://github.com/rapidsai/cucim/wiki/release_notes_v21.08.02)
