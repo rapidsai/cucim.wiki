@@ -16,15 +16,15 @@ Please check [this notebook](https://nbviewer.org/github/rapidsai/cucim/blob/bra
 
 #### Unaligned Case (`per_process`, JPEG-compressed SVS file)
 
-![image](https://user-images.githubusercontent.com/1928522/140428606-cb8fafd0-69aa-4eb5-a5af-9e6da17e0fc9.png)
+![image](https://user-images.githubusercontent.com/1928522/141350490-06fdd8cb-5be2-42e4-9774-c7b76fab6f9a.png)
 
 #### Unaligned Case (`per_process`, JPEG2000 RGB-compressed SVS file)
 
-![image](https://user-images.githubusercontent.com/1928522/140428632-06de39da-8286-48de-9565-a796cd62608b.png)
+![image](https://user-images.githubusercontent.com/1928522/141093324-574b532e-ad42-4d61-8473-4c3e07e3feae.png)
 
 #### Unaligned Case (`per_process`, JPEG2000 YCbCr-compressed SVS file)
 
-![image](https://user-images.githubusercontent.com/1928522/140428661-e9ee371d-d685-442c-89ec-468c62b5a5af.png)
+![image](https://user-images.githubusercontent.com/1928522/141093381-8ab0161d-1b17-4e80-a680-86abfbf2fa65.png)
 
 The detailed data is available [here](https://docs.google.com/spreadsheets/d/15D1EqNI_E9x_S8i3kJLwBxMcEmwk8SafW0WryMrAm6A/edit#gid=369408723).
 
