@@ -132,7 +132,7 @@ We have compared performance against Tifffile for loading the entire image.
   
 ##### Experiment Setup
 
-Benchmarked loading several images with Tifffile.
+Benchmarked loading several images with [Tifffile](https://github.com/cgohlke/tifffile).
 + Use read_region() APIs to read the entire image (.svs/.tiff) at the largest resolution level.
     - Performed on the following images that use a different compression method
         * JPEG2000 YCbCr: [TUPAC-TR-467.svs](https://drive.google.com/drive/u/0/folders/0B--ztKW0d17XYlBqOXppQmw0M2M), 55MB, 19920x26420, tile size 240x240
