@@ -12,7 +12,7 @@ cuCIM now supports loading the entire image with multi-threads. It also supports
 
 If `device` parameter of `read_region()` method is `"cuda"`, it loads a relevant portion of the image file (compressed tile data) into GPU memory using cuFile(GDS, GPUDirect Storage), then decompress those data using nvJPEG's [Batched Image Decoding API](https://docs.nvidia.com/cuda/nvjpeg/index.html#nvjpeg-batched-image-decoding).
 
-Current implementations are not efficient and performance is poor compared to CPU implementations. However, we plan to improve it in the next versions.
+Current implementations are not efficient and performance is poor compared to CPU implementations. However, we plan to improve it over the next versions.
 
 #### Example API Usages
 
