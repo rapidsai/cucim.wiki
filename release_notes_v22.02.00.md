@@ -243,6 +243,12 @@ Benchmarked loading several images with [Tifffile](https://github.com/cgohlke/ti
   - cuCIM [12 threads]: 0.8037087645381689
   - tifffile [12 threads]: 1.1474561678245663
 
+### 3. Allow CuPy 10
+
+Relaxes version constraints to allow CuPy 10 (in meta.yaml).
+
+`cupy 9.*` => `cupy >=9,<11.0.0a0`
+
 ## 🛠️ Improvements
 
 - Add missing imports tests ([#183](https://github.com/rapidsai/cucim/pull/183)) [@Ethyling](https://github.com/Ethyling)
