@@ -62,11 +62,11 @@ Introduces new deprecations as in scikit-image 0.19.
 
 Specifically:
 
-`selem` -> `footprint`
-`grey` -> `gray`
-`iterations` -> `num_iter`
-`max_iter` -> `max_num_iter`
-`min_iter` -> `min_num_iter`
+- `selem` -> `footprint`
+- `grey` -> `gray`
+- `iterations` -> `num_iter`
+- `max_iter` -> `max_num_iter`
+- `min_iter` -> `min_num_iter`
 
 ### 2. Supporting Multithreading and Batch Processing
 
