@@ -1,4 +1,4 @@
-# Version 22.02.01 (Mar 24, 2022)
+# Version 22.02.01 (Mar 25, 2022)
 
 This version would be only available through the PyPI package (https://pypi.org/project/cucim/22.2.1/).
 
@@ -53,7 +53,7 @@ True
 ## 🛠️ Improvements
 
 - Remove verbose plugin messages temporarily
-  - Address [#109](https://github.com/rapidsai/cucim/issues/109)
+  - Address [#109](https://github.com/rapidsai/cucim/issues/109) ([BUG] - Info messages appearing as warnings in Jupyter notebooks)
   - Will support log level configuration later
 
 ## 📖 Documentation
