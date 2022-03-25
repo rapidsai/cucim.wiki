@@ -2,6 +2,12 @@
 
 This version would be only available through the PyPI package (https://pypi.org/project/cucim/22.2.1/).
 
+cuCIM's GPUDirectStorage (GDS) API was introduced at GTC 2022 Spring "[Accelerating Storage IO to GPUs with Magnum IO [S41347]](https://events.rainfocus.com/widget/nvidia/gtcspring2022/sessioncatalog/session/1634960000577001Etxp)" session on March 24.
+
+cuCIM's GDS API examples are available at <https://github.com/NVIDIA/MagnumIO/tree/main/gds/readers/cucim-gds>.
+
+<a href="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png"><img src="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png" width="600" ></a> <a href="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png"><img src="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png" width="600" ></a>
+
 ## 🐛 Bug Fixes
 
 - Check nullptr of handler in CuFileDriver::close() ([#229](https://github.com/rapidsai/cucim/pull/229)) [@gigony](https://github.com/gigony)
