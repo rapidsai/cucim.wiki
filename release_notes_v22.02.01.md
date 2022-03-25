@@ -6,7 +6,7 @@ cuCIM's GPUDirectStorage (GDS) API was introduced at GTC 2022 Spring "[Accelerat
 
 cuCIM's GDS API examples are available at <https://github.com/NVIDIA/MagnumIO/tree/main/gds/readers/cucim-gds>.
 
-<a href="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png"><img src="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png" width="600" ></a> <a href="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png"><img src="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png" width="600" ></a>
+<a href="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png"><img src="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png" width="400" ></a> <a href="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png"><img src="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png" width="400" ></a>
 
 ## 🐛 Bug Fixes
 
