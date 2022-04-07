@@ -1,4 +1,4 @@
-# Version 22.04.00 (Apr 02, 2022)
+# Version 22.04.00 (Apr 06, 2022)
 
 This version would be available through both Conda (https://anaconda.org/rapidsai/cucim) and PyPI package (https://pypi.org/project/cucim/22.04.00/).
 
