@@ -8,7 +8,7 @@ cuCIM's GDS API examples are available at <https://github.com/NVIDIA/MagnumIO/tr
 
 <a href="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png"><img src="https://user-images.githubusercontent.com/1928522/160081926-04e0d485-0cdf-460a-9231-2ab50a53c9b1.png" width="400" ></a> <a href="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png"><img src="https://user-images.githubusercontent.com/1928522/160082017-09763d09-8879-4cdd-8e9b-e88b675c4bb8.png" width="400" ></a>
 
-In below sections, ✨ means the item is a new change in cuCIM's PyPI change, compared with the previous release (v22.02.01).
+In the below sections, ✨ means that the item is a new change in cuCIM's PyPI package, compared with the previous release (v22.02.01).
 
 ## 🚨 Breaking Changes
 
