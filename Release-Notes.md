@@ -2,6 +2,8 @@
 
 ## 2022
 
+
+### [v22.06.00](https://github.com/rapidsai/cucim/wiki/release_notes_v22.06.00)
 ### [v22.04.00](https://github.com/rapidsai/cucim/wiki/release_notes_v22.04.00)
 ### [v22.02.01](https://github.com/rapidsai/cucim/wiki/release_notes_v22.02.01)
 ### [v22.02.00](https://github.com/rapidsai/cucim/wiki/release_notes_v22.02.00)
