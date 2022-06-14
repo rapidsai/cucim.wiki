@@ -23,7 +23,7 @@ Additional details of the changes in this release are given below.
 ## 🚀 New Features
 
 1. add missing `cucim.skimage.segmentation.clear_border` function ([#267](https://github.com/rapidsai/cucim/pull/267)) [@grlee77](https://github.com/grlee77)
-2. add `cucim.core.operations.color.stain_extraction_pca` and `cucim.core.operations.color.normalize_colors_pca` for digital pathology H&E stain extraction and normalization ([#273]((https://github.com/rapidsai/cucim/pull/273))) [@grlee77](https://github.com/grlee77), [@drbeh](https://github.com/drbeh)
+2. add `cucim.core.operations.color.stain_extraction_pca` and `cucim.core.operations.color.normalize_colors_pca` for digital pathology H&E stain extraction and normalization ([#273](https://github.com/rapidsai/cucim/pull/273)) [@grlee77](https://github.com/grlee77), [@drbeh](https://github.com/drbeh)
 
 ## 🛠️ Improvements
 
@@ -43,5 +43,5 @@ Additional details of the changes in this release are given below.
 - Add missing API docs ([#275](https://github.com/rapidsai/cucim/pull/275)) [@grlee77](https://github.com/grlee77)
 
 ## New Contributors
-* Alexandr Kalinin ([@alxndrkalinin](https://github.com/alxndrkalinin)) made their first contribution in https://github.com/rapidsai/cucim/pull/272
-* Behrooz Hashemian ([@drbeh](https://github.com/drbeh)) made their first contribution in https://github.com/rapidsai/cucim/pull/273
+* Alexandr Kalinin (@alxndrkalinin) made their first contribution in https://github.com/rapidsai/cucim/pull/272
+* Behrooz Hashemian (@drbeh) made their first contribution in https://github.com/rapidsai/cucim/pull/273
