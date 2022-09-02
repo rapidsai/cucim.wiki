@@ -4,4 +4,4 @@ This release fixes a bug in the 2D Euclidean distance transform for larger image
 
 ## 🐛 Bug Fixes
 
-- Euclidean distance transform: fix bad choice of block parameters (#393) @grlee77
+- Euclidean distance transform: fix bad choice of block parameters ([#393](https://github.com/rapidsai/cucim/pull/393)) [@grlee77](https://github.com/grlee77))
