@@ -1,3 +1,5 @@
+# cuCIM 22.12.00 (9 Dec 2022)
+
 ## 🚨 Breaking Changes
 
 - The implementation of ridge filters (`cucim.skimage.filters.frangi`, `cucim.skimage.filters.hessian`, `cucim.skimage.filters.meijering`, `cucim.skimage.filters.sato`) has been overhauled to better match their descriptions in the literature. These behave qualitatively the same, but will return
