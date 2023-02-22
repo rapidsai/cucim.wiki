@@ -1,5 +1,9 @@
 # Release Notes
 
+## 2023
+
+### [v23.02.00](https://github.com/rapidsai/cucim/wiki/release_notes_v23.02.00)
+
 ## 2022
 
 ### [v22.12.00](https://github.com/rapidsai/cucim/wiki/release_notes_v22.12.00)
